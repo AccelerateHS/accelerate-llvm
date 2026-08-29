@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and the
 project adheres to the [Haskell Package Versioning
 Policy (PVP)](https://pvp.haskell.org)
 
+## [1.4.0.1] - 2026-08-29
+### Fixed
+  * More robust `clang` output parsing (allows building tests during Nix packaging) [accelerate-llvm#117]
+
 ## [1.4.0.0] - 2026-04-02
 ### Changed
   * Support for LLVM-15 to 22 (15 only on native backend, 16 and newer are supported on native and PTX).
@@ -76,4 +80,4 @@ Special thanks to those who contributed patches as part of this release:
 [1.0.0.0]:    https://github.com/AccelerateHS/accelerate-llvm/compare/be7f91295f77434b2103c70aa1cabb6a4f2b09a8...1.0.0.0
 
 [#407]:       https://github.com/AccelerateHS/accelerate/issues/407
-
+[accelerate-llvm#117]: https://github.com/AccelerateHS/accelerate-llvm/issues/117
