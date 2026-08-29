@@ -59,7 +59,7 @@ hostLLVMVersion =
   --   "warning: Skipping impure flag -march=native because NIX_ENFORCE_NO_NATIVE is set"
   -- and the same for -mcpu. Skip those and potential other such warnings by trying the first 5.
   -- (Having NIX_ENFORCE_NO_NATIVE set obviously cripples performance, but since compiling the
-  -- test suite entails kernel a compilation (for runQ testing) it's good if this just works.
+  -- test suite entails a kernel compilation (for runQ testing) it's good if this just works.
   -- At runtime the warning goes to stderr and will be shown to the user if relevant.)
   case catMaybes (map tryFromLine (take 5 (lines clangMachineVersionOutput))) of
     res : _ -> res
