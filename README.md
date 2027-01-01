@@ -24,7 +24,7 @@ features as well as report (or fix!) bugs on the [issue tracker][Issues].
  * [Dependencies](#dependencies)
    * [macOS](#macos)
    * [Debian/Ubuntu](#debianubuntu)
-   * [Arch Linux](#archlinux)
+   * [Arch Linux](#arch-linux)
    * [Windows](#windows)
 
 
